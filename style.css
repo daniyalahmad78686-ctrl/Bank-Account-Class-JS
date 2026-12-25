@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    padding: 12px 4px 0;
+    background-color: #f4f6fb;
+}
+
+.main-container {
+    min-height: calc(100vh - 12px);
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.bank-card {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 548px;
+    padding: 29px 28px 35px;
+    border: 1px solid #e5e7eb;
+    border-radius: 15px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+}
+
+.bank-card h2 {
+    font-size: 21px;
+    color: #252b36;
+    margin-bottom: 7px;
+}
+
+.description {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 26px;
+}
+
+.bank-card h3 {
+    font-size: 17px;
+    color: #777b80;
+    margin-bottom: 13px;
+}
+
+.balance {
+    background: #f0f2ff;
+    border: 1px solid #e7e9f0;
+    border-radius: 10px;
+    padding: 19px 10px;
+    text-align: center;
+    color: #09976e;
+    font-size: 29px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    font-size: 15px;
+    border: 1px solid #e0e0e0;
+    border-radius: 10px;
+    outline: none;
+    margin-bottom: 14px;
+}
+
+input:focus {
+    border-color: #2563eb;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+button {
+    background: #2863e9;
+    color: white;
+    border: none;
+    border-radius: 11px;
+    padding: 14px 18px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #174bc2;
+}
